@@ -16,5 +16,6 @@ Points à travailler
 * Symphony : Comprendre le fonctionnement du framework
 * Doctrine : Object relational Mapping (ORM)
 * Bootstrap : Web responsive design
+* Composer : Gestionnaire de dépendances
 * Mise en cache
 
