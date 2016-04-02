@@ -10,4 +10,9 @@ Description de la base de données de l'application Web Eventis. L'application d
 ## Tables
 1. Utilisateurs : ID_Utilisateur / Etat Civil / Booléen admin / Mail / Infos de connexion
 1. News : ID_News / Titre / Corps / ID_Categorie / Auteur (ID_Utilisateur)
-1. Categorie : ID_Categorie / Nom categorie / Image 
+1. Categorie : ID_Categorie / Nom categorie / Image
+
+## Régénération des Entity via Doctrine
+_Supprimer au préalable les Entity existantes_
+php bin/console doctrine:mapping:import --force AppBundle
+php bin/console doctrine:mapping:convert annotation ./src 
