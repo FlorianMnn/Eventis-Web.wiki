@@ -14,5 +14,6 @@ Description de la base de données de l'application Web Eventis. L'application d
 
 ## Régénération des Entity via Doctrine
 _Supprimer au préalable les Entity existantes_
+
 php bin/console doctrine:mapping:import --force AppBundle
 php bin/console doctrine:mapping:convert annotation ./src 
